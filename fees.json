@@ -1,0 +1,79 @@
+{
+  "version": "2025-Q4",
+  "last_updated": "2025-10-24",
+  "metadata": {
+    "source": "Amazon Seller Central",
+    "update_frequency": "Quarterly"
+  },
+  "referral_fees": {
+    "default": 0.15,
+    "electronics": 0.08,
+    "computers": 0.08,
+    "clothing": 0.17,
+    "jewelry": 0.20,
+    "automotive": 0.12
+  },
+  "fba_fees": {
+    "small_standard_envelope": 2.63,
+    "small_standard_0-4oz": 3.22,
+    "small_standard_4-8oz": 3.40,
+    "small_standard_8-12oz": 3.58,
+    "small_standard_12-16oz": 3.77,
+    "large_standard_0-1lb": 5.14,
+    "large_standard_1-2lb": 5.98,
+    "large_standard_2-3lb": 7.41,
+    "large_bulky_0-50lb": 20.02
+  },
+  "storage_fees_per_cubic_ft": {
+    "standard_jan_sep": 0.87,
+    "standard_oct_dec": 2.40,
+    "oversize_jan_sep": 0.56,
+    "oversize_oct_dec": 0.87
+  },
+  "monthly_storage_fees": {
+    "note": "Charged on 15th of each month for previous month's average daily volume"
+  },
+  "long_term_storage": {
+    "days_181_365": 3.45,
+    "days_365_plus": 6.90,
+    "note": "Per cubic foot, assessed monthly"
+  }
+}
+```
+
+4. Scroll down, **Commit message:** "Initial fee data Q4 2025"
+5. Click **"Commit new file"**
+
+---
+
+### **STEP 4: Enable GitHub Pages** (5 min)
+
+1. Click **"Settings"** tab (top of repo)
+2. Scroll to **"Pages"** in left sidebar
+3. Under **"Source"**, select: **"main"** branch
+4. Click **"Save"**
+5. Wait 1-2 minutes for deployment
+
+---
+
+### **STEP 5: Get Your API URL** (2 min)
+
+Your API is now live at:
+```
+https://YOUR-USERNAME.github.io/amazon-fees-api/fees.json
+```
+
+**Test it:**
+- Open that URL in your browser
+- You should see your JSON data!
+
+---
+
+### **STEP 6: Test with IMPORTDATA** (5 min)
+
+Open Google Sheets:
+
+1. Create new sheet
+2. In cell A1, paste:
+```
+=IMPORTDATA("https://YOUR-USERNAME.github.io/amazon-fees-api/fees.json")
